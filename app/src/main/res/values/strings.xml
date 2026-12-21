@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Royal Ludo</string>
+    <string name="tagline">Classic tabletop strategy, reimagined</string>
+    <string name="action_quick_play">Quick Play</string>
+    <string name="action_pass_play">Pass &amp; Play</string>
+    <string name="action_vs_computer">Vs Computer</string>
+    <string name="action_custom_match">Custom Match</string>
+    <string name="action_room_lobby">Room Lobby</string>
+    <string name="action_rules">Rules</string>
+    <string name="action_roll_dice">Roll</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_restart">Restart Match</string>
+    <string name="action_new_game">New Game</string>
+    <string name="action_home">Home</string>
+    <string name="action_play_again">Play Again</string>
+    <string name="action_share_code">Share Code</string>
+    <string name="action_copy_code">Copy</string>
+    <string name="action_create_room">Create Room</string>
+    <string name="action_join_room">Join Room</string>
+    <string name="action_start_match">Start Match</string>
+    <string name="action_close">Close</string>
+    <string name="label_move_history">Move History</string>
+    <string name="label_ai_difficulty">AI Difficulty</string>
+    <string name="label_players">Players</string>
+    <string name="label_room_code">Room Code</string>
+    <string name="label_paused">Game Paused</string>
+    <string name="label_victory">Royal Victory!</string>
+    <string name="desc_home_bg">Decorative royal emerald tabletop background</string>
+    <string name="desc_table_bg">Dark emerald velvet tabletop surface</string>
+    <string name="desc_sound_toggle">Toggle sound effects</string>
+    <string name="desc_pause_game">Pause game</string>
+    <string name="desc_back">Navigate back</string>
+    <string name="desc_history">Open move history</string>
+    <string name="desc_rules">Open game rules</string>
+    <string name="desc_dice">Roll the die</string>
+</resources>

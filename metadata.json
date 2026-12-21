@@ -1,0 +1,6 @@
+{
+  "name": "Royal Ludo",
+  "description": "Classic 3D-style Ludo board game with local multiplayer, intelligent AI opponents (Easy, Medium, Hard), animated dice, move history, and room lobby.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
